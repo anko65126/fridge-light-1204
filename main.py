@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "3:07 a.m. The last slice of your sister's birthday cake, eaten "
-    "'so it would not dry out.' At breakfast she will blame the dog. "
-    "I saw whose fork that was."
+    "3:07 a.m. The last slice of your sister's birthday cake, eaten barefoot "
+    "'so it would not dry out.' She will blame the dog at breakfast. "
+    "I saw the fork."
 )
 
 
